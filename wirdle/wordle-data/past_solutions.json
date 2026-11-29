@@ -13914,5 +13914,12 @@
     "solution": "sheaf",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-11-28",
+    "puzzle_number": 1988,
+    "solution": "woozy",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
