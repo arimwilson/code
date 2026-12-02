@@ -13928,5 +13928,19 @@
     "solution": "peony",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-11-30",
+    "puzzle_number": 1990,
+    "solution": "worth",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
+  },
+  {
+    "date": "2026-12-01",
+    "puzzle_number": 1991,
+    "solution": "sauce",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
