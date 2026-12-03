@@ -13942,5 +13942,12 @@
     "solution": "sauce",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-02",
+    "puzzle_number": 1992,
+    "solution": "dorky",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
