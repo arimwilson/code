@@ -13949,5 +13949,12 @@
     "solution": "dorky",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-03",
+    "puzzle_number": 1993,
+    "solution": "radar",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
