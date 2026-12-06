@@ -13963,5 +13963,12 @@
     "solution": "fight",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-05",
+    "puzzle_number": 1995,
+    "solution": "cress",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
