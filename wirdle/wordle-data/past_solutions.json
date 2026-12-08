@@ -13977,5 +13977,12 @@
     "solution": "rally",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-07",
+    "puzzle_number": 1997,
+    "solution": "diode",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
