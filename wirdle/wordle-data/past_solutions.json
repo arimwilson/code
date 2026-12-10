@@ -13984,5 +13984,12 @@
     "solution": "diode",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-08",
+    "puzzle_number": 1998,
+    "solution": "smoky",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
