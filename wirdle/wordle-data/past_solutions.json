@@ -13998,5 +13998,12 @@
     "solution": "quiet",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": true
+  },
+  {
+    "date": "2026-12-10",
+    "puzzle_number": 2000,
+    "solution": "sappy",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
