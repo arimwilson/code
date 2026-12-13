@@ -14005,5 +14005,12 @@
     "solution": "sappy",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-11",
+    "puzzle_number": 2001,
+    "solution": "zilch",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
