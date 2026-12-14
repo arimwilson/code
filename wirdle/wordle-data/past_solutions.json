@@ -14012,5 +14012,12 @@
     "solution": "zilch",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-12",
+    "puzzle_number": 2002,
+    "solution": "agave",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
