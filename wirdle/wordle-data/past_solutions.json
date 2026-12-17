@@ -14040,5 +14040,12 @@
     "solution": "afire",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-16",
+    "puzzle_number": 2006,
+    "solution": "layup",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
