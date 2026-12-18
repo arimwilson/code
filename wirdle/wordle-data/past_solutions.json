@@ -14047,5 +14047,12 @@
     "solution": "layup",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-17",
+    "puzzle_number": 2007,
+    "solution": "vroom",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
