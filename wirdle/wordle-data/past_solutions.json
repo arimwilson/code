@@ -14054,5 +14054,12 @@
     "solution": "vroom",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-18",
+    "puzzle_number": 2008,
+    "solution": "tread",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
