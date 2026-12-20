@@ -14061,5 +14061,12 @@
     "solution": "tread",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-19",
+    "puzzle_number": 2009,
+    "solution": "stuck",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
