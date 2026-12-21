@@ -14068,5 +14068,12 @@
     "solution": "stuck",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-20",
+    "puzzle_number": 2010,
+    "solution": "nexus",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
