@@ -14075,5 +14075,12 @@
     "solution": "nexus",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-21",
+    "puzzle_number": 2011,
+    "solution": "flush",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
