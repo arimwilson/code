@@ -14082,5 +14082,12 @@
     "solution": "flush",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-22",
+    "puzzle_number": 2012,
+    "solution": "dozen",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": true
   }
 ]
