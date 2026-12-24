@@ -14089,5 +14089,12 @@
     "solution": "dozen",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": true
+  },
+  {
+    "date": "2026-12-23",
+    "puzzle_number": 2013,
+    "solution": "hedge",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
