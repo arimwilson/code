@@ -14103,5 +14103,12 @@
     "solution": "abode",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-25",
+    "puzzle_number": 2015,
+    "solution": "swift",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
