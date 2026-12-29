@@ -14124,5 +14124,12 @@
     "solution": "guilt",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-28",
+    "puzzle_number": 2018,
+    "solution": "sleet",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
