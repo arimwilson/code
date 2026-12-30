@@ -14131,5 +14131,12 @@
     "solution": "sleet",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-29",
+    "puzzle_number": 2019,
+    "solution": "imply",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
