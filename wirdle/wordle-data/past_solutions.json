@@ -14145,5 +14145,12 @@
     "solution": "timid",
     "source": "nytimes.com/svc/wordle/v2",
     "is_repeat": false
+  },
+  {
+    "date": "2026-12-31",
+    "puzzle_number": 2021,
+    "solution": "shiny",
+    "source": "nytimes.com/svc/wordle/v2",
+    "is_repeat": false
   }
 ]
